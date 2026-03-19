@@ -1,0 +1,40 @@
+Parte 1 — Carregando a base
+
+1.  Carregue o arquivo CSV em um DataFrame chamado df.
+2.  Mostre as 5 primeiras linhas da base.
+3.  Mostre a quantidade de linhas e colunas.
+4.  Mostre os nomes das colunas.
+
+Parte 2 — Conhecendo os dados
+
+5.  Mostre os tipos de dados de cada coluna.
+6.  Verifique quantos valores nulos existem em cada coluna.
+7.  Mostre quantos jogadores existem na base.
+
+Parte 3 — Consultas simples
+
+8.  Mostre apenas a coluna nome.
+9.  Mostre as colunas:
+    -   nome
+    -   idade
+    -   clube
+    -   overall
+10. Mostre os jogadores com idade maior que 30 anos.
+11. Mostre os jogadores com overall maior que 85.
+12. Mostre os jogadores do Brasil.
+13. Mostre os jogadores do clube Palmeiras.
+
+Parte 4 — Ordenação
+
+14. Ordene os jogadores do maior para o menor overall.
+15. Mostre os 10 jogadores com maior valor de mercado.
+16. Mostre os 10 jogadores mais novos.
+
+Parte 5 — Respostas curtas
+
+Responda com base no dataset:
+
+17. Qual é o jogador com maior overall?
+18. Qual é o jogador com maior valor de mercado?
+19. Qual clube aparece mais vezes na base?
+20. Qual nacionalidade aparece mais vezes?

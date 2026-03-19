@@ -1,0 +1,12 @@
+Alguns jogadore estão com o campo NOME null
+campo idade estar com tipo de dado errado (estar como string ) o correto é INT ou numeric
+(por isso tem dados como " vinte e cinco" em string , tbm tem valor negatico como " -2" , valores null)
+valor_mercado - tbm estar como STR , sem tratamento algum 
+Erros de espaçamentos 
+idade como FLOAT em algus valores 
+valor_mercado e salario_mensal como STR
+variações para mesmos nomes (Brasil,brasil,BRASIL) ai fica como diferentes 
+nomes de jogadores repetidos 
+IDs duplicados
+data_contrat - valores null
+ativo - taparece 

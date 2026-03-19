@@ -1,0 +1,23 @@
+#   Column             Non-Null Count  Dtype  #informação importante os caba #
+---  ------             --------------  -----
+ 0   id_jogador         181 non-null    int64
+ 1   nome               180 non-null    str
+ 2   idade              180 non-null    str
+ 3   posicao            181 non-null    str
+ 4   clube              179 non-null    str
+ 5   nacionalidade      179 non-null    str
+ 6   overall            180 non-null    float64
+ 7   potencial          180 non-null    float64
+ 8   valor_mercado      181 non-null    str
+ 9   salario_mensal     180 non-null    str
+ 10  altura_cm          180 non-null    float64
+ 11  peso_kg            180 non-null    float64
+ 12  pe_preferido       181 non-null    str
+ 13  partidas           181 non-null    int64
+ 14  gols               181 non-null    int64
+ 15  assistencias       181 non-null    int64
+ 16  cartoes_amarelos   181 non-null    int64
+ 17  cartoes_vermelhos  181 non-null    int64
+ 18  data_contrato      180 non-null    str
+ 19  ativo              181 non-null    str
+dtypes: float64(4), int64(6), str(10)               

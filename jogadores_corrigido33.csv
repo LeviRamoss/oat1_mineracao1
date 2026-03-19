@@ -1,0 +1,173 @@
+id_jogador,nome,idade,posicao,clube,nacionalidade,overall,potencial,valor_mercado,salario_mensal,altura_cm,peso_kg,pe_preferido,partidas,gols,assistencias,cartoes_amarelos,cartoes_vermelhos,data_contrato,ativo
+1,Pedro Cardoso,36,PE,Palmeiras,Peru,75.0,77.0,8831599.0,269957.0,170.0,73.0,Direito,1,1,7,8,2,2025-04-19,True
+2,Lucas Pereira,38,GOL,Santos,Paraguai,86.0,90.0,74890520.0,1324256.0,178.0,81.0,Direito,26,7,14,1,1,2026-02-01,False
+3,Enzo Oliveira,27,VOL,Inter,Colômbia,85.0,86.0,97375663.0,4863180.0,177.0,64.0,Direito,2,2,14,10,0,2028-03-31,True
+4,Rafael Barbosa,23,PE,Vitória,Chile,88.0,93.0,71966312.0,618967.0,175.0,94.0,Ambidestro,24,8,14,3,0,2030-03-09,False
+5,Mateus Gomes,24,GOL,Santos,Colômbia,69.0,72.0,18067368.0,1789852.0,185.0,73.0,Ambidestro,14,10,10,7,1,2030-02-23,True
+6,Diego Almeida,28,PD,Corinthians,Equador,86.0,92.0,24703309.0,415240.0,172.0,69.0,Ambidestro,15,8,13,2,2,2029-09-26,True
+7,Pedro Cardoso,28,LE,Bahia,Paraguai,85.0,85.0,30244558.0,2482057.0,192.0,70.0,Esquerdo,38,14,8,0,2,2027-12-15,True
+8,Rafael Cardoso,32,PE,Inter,Brasil,72.0,77.0,87314979.0,4118721.0,166.0,67.0,Esquerdo,19,16,6,4,0,2025-08-26,True
+9,Gabriel Costa,28,PE,Grêmio,Uruguai,70.0,78.0,71450596.0,4446448.0,192.0,73.0,Ambidestro,5,5,15,3,2,2028-06-30,False
+10,Thiago Oliveira,37,ZAG,Vitória,Brasil,71.0,74.0,148992176.0,1950342.0,179.0,60.0,Direito,28,28,14,10,0,2027-07-27,True
+11,Bruno Cardoso,17,ZAG,Corinthians,Equador,76.0,83.0,65529074.0,3987584.0,191.0,72.0,Direito,4,4,7,1,2,2029-11-01,False
+12,Mateus Araujo,29,LE,Vitória,Argentina,89.0,90.0,67048176.0,1627174.0,177.0,94.0,Esquerdo,29,27,1,2,1,2027-01-22,False
+13,Lucas Oliveira,30,MEI,São Paulo,Uruguai,110.0,77.0,109395943.0,4093853.0,195.0,73.0,Esquerdo,4,3,3,0,0,2029-04-02,True
+14,Vinicius Costa,28,VOL,São Paulo,Colômbia,90.0,98.0,58738638.0,510593.0,168.0,80.0,Direito,29,9,13,0,2,2030-05-07,True
+15,Thiago Araujo,17,GOL,Palmeiras,Chile,87.0,88.0,10968071.0,707726.0,191.0,93.0,Esquerdo,5,1,2,4,0,2028-07-10,True
+16,Lucas Fernandes,24,LE,Cruzeiro,Argentina,78.0,79.0,19965774.0,4530004.0,178.0,92.0,Esquerdo,8,4,14,2,1,2025-10-09,True
+17,Lucas Cardoso,27,VOL,Bahia,Argentina,87.0,95.0,36348496.0,2238500.0,172.0,66.0,Ambidestro,10,7,9,8,0,2028-01-21,False
+18,Felipe Souza,35,MEI,Palmeiras,Peru,-5.0,91.0,74570783.0,389826.0,165.0,81.0,Direito,21,6,8,10,1,2026-10-24,False
+19,Murilo Souza,33,LE,Vitória,Uruguai,70.0,72.0,115669993.0,1089090.0,167.0,79.0,Esquerdo,35,0,3,0,1,2027-05-11,True
+20,Thiago Pereira,37,PE,Corinthians,Peru,87.0,89.0,6953539.0,1524586.0,186.0,86.0,Ambidestro,22,17,13,3,1,2026-10-15,True
+21,André Almeida,28,ATA,São Paulo,Brasil,82.0,87.0,52142883.0,3362574.0,186.0,77.0,Direito,30,7,6,4,1,2030-09-18,False
+22,Pablo Nascimento,37,GOL,Flamengo,Argentina,76.0,150.0,116952320.0,2919833.0,185.0,87.0,Ambidestro,21,0,3,8,0,2029-04-27,True
+23,João Gomes,24,ATA,Cruzeiro,Paraguai,79.0,85.0,33753853.0,2539285.0,197.0,79.0,Ambidestro,27,0,6,6,1,2029-07-07,False
+24,Marcos Rocha,33,PD,Bahia,Peru,89.0,91.0,147385774.0,23405.0,184.0,78.0,Direito,12,6,12,6,2,2028-08-12,False
+25,João Lima,30,LD,Inter,Paraguai,91.0,93.0,73142178.5,1990220.0,184.0,74.0,Direito,13,8,15,2,0,2025-07-09,True
+26,Vinicius Araujo,31,PE,São Paulo,Uruguai,90.0,96.0,1788424.0,914119.0,192.0,74.0,Direito,29,13,6,8,1,2025-07-25,True
+27,Caio Cardoso,19,LD,Grêmio,Uruguai,82.0,90.0,127719448.0,3795458.0,181.0,75.0,Ambidestro,8,7,10,4,2,2030-06-08,True
+28,Carlos Cardoso,24,LD,Palmeiras,Uruguai,76.0,81.0,40788297.0,2549858.0,189.0,69.0,Ambidestro,4,2,7,3,0,2029-08-27,False
+29,Enzo Rocha,26,GOL,Flamengo,Peru,74.0,80.0,128338272.0,69459.0,187.0,79.0,Esquerdo,29,13,1,6,2,2027-06-23,False
+30,Enzo Pereira,23,VOL,Grêmio,Uruguai,80.0,85.0,143677721.0,246210.0,190.0,61.0,Direito,27,15,0,10,1,2026-07-10,False
+31,Carlos Gomes,21,ATA,Santos,Colômbia,74.0,81.0,113462947.0,2136206.0,182.0,90.0,Direito,16,12,10,8,0,2028-12-04,True
+32,Marcos Costa,36,PE,São Paulo,Uruguai,74.0,74.0,127420579.0,979568.0,178.0,89.0,Ambidestro,2,0,7,4,1,2026-11-19,True
+33,Enzo Rodrigues,21,VOL,Palmeiras,Chile,77.0,83.0,27653922.0,2549858.0,172.0,62.0,Esquerdo,6,4,0,8,1,2029-02-26,True
+34,Diego Fernandes,32,ZAG,Corinthians,Peru,71.0,77.0,47581404.0,4396728.0,182.0,77.0,Esquerdo,0,0,15,7,1,2028-01-05,False
+35,Carlos Silva,23,PE,Grêmio,Paraguai,82.0,88.0,49112264.0,4109865.0,178.0,82.0,Esquerdo,17,14,7,5,1,2028-02-06,True
+36,Thiago Teixeira,32,MEI,Grêmio,Equador,83.0,91.0,4928703.0,800588.0,183.0,74.0,Esquerdo,5,1,13,3,1,2029-02-20,False
+37,Felipe Lima,33,GOL,Bahia,Chile,79.0,86.0,32688316.0,1635514.0,185.0,67.0,Ambidestro++,22,13,10,8,2,2027-01-29,True
+38,André Almeida,22,LD,Vitória,Uruguai,71.0,74.0,81439339.0,138685.0,173.0,77.0,Direito,17,16,9,0,2,2028-04-11,True
+39,Vinicius Teixeira,36,LD,Grêmio,Paraguai,86.0,90.0,49789745.0,450979.0,181.0,90.0,Direito,6,6,0,1,1,2030-07-08,True
+40,Pedro Cardoso,34,ATACANTE,Santos,Chile,70.0,73.0,140576996.0,3210842.0,193.0,88.0,Esquerdo,9,2,9,9,1,2028-06-04,True
+41,Rafael Almeida,35,PE,Corinthians,Argentina,76.0,77.0,42318905.0,42445.0,191.0,88.0,Ambidestro,13,10,6,9,1,2028-04-07,True
+42,Felipe Rocha,23,VOL,São Paulo,Peru,89.0,92.0,31110028.0,4588120.0,179.0,69.0,Esquerdo,18,14,2,2,0,2025-09-02,True
+43,Enzo Nascimento,25,VOL,Inter,Equador,90.0,94.0,117810001.0,694795.0,167.0,87.0,Ambidestro,28,3,14,5,2,2025-01-01,True
+44,Pablo Souza,18,MEI,Corinthians,Equador,89.0,93.0,139608294.0,3729689.0,182.0,71.0,Ambidestro,36,18,0,6,2,2030-07-08,True
+45,Rafael Gomes,31,ZAG,Santos,Equador,89.0,90.0,77667875.0,3379236.0,167.0,89.0,Direito,26,10,10,5,1,2028-08-17,True
+46,Rodrigo Barbosa,28,GOL,Vitória,Equador,69.0,72.0,118959464.0,452950.0,178.0,77.0,Ambidestro,0,0,13,2,1,2029-11-30,False
+47,André Cardoso,19,ATA,Flamengo,Peru,90.0,92.0,25320655.0,1904925.0,172.0,89.0,Direito,38,25,7,10,0,2030-08-04,False
+48,Gustavo Cardoso,32,VOL,Corinthians,Peru,83.0,86.0,51466581.0,4283433.0,173.0,64.0,Esquerdo,26,26,15,6,1,2030-09-11,False
+49,Murilo Teixeira,16,VOL,Vitória,Paraguai,72.0,79.0,148454203.0,4578621.0,189.0,89.0,Esquerdo,19,18,-4,3,2,2027-09-06,False
+50,Enzo Costa,23,LE,Grêmio,Brasil,90.0,96.0,34188974.0,4233523.0,186.0,66.0,Esquerdo,2,1,15,1,2,2030-02-15,True
+51,Felipe Gomes,39,PD,Cruzeiro,Peru,70.0,77.0,21859479.0,2776207.0,189.0,80.0,Ambidestro,26,20,4,7,2,2025-05-28,True
+52,Pedro Fernandes,23,VOL,Corinthians,Colômbia,81.0,82.0,8070469.0,405800.0,185.0,63.0,Esquerdo,10,50,2,5,1,2029-10-31,True
+53,João Monteiro,23,GOL,Santos,Chile,73.0,75.0,133891534.0,4911876.0,174.0,74.0,Esquerdo,26,18,5,10,1,2030-02-26,False
+54,Rafael Oliveira,37,ATA,Grêmio,Paraguai,89.0,97.0,80603606.0,3579361.0,181.0,89.0,Esquerdo,29,28,9,3,1,2030-06-03,True
+55,Lucas Araujo,23,LE,Bahia,Brasil,90.0,94.0,13465214.0,-3000.0,183.0,74.0,Ambidestro,36,11,9,5,0,2027-02-18,False
+56,Mateus Rocha,37,PD,Vitória,Uruguai,77.0,84.0,24494993.0,2495565.0,185.0,86.0,Direito,6,5,1,3,0,2029-02-07,False
+57,Pedro Fernandes,21,VOL,Palmeiras,Uruguai,91.0,96.0,60862982.0,3353729.0,188.0,65.0,Esquerdo,30,30,9,0,1,2026-05-22,False
+58,Vinicius Silva,27,VOL,Cruzeiro,Uruguai,71.0,74.0,59722804.0,550302.0,194.0,79.0,Ambidestro,37,12,11,6,0,2026-07-27,True
+59,Gabriel Araujo,17,VOL,Grêmio,Paraguai,75.0,83.0,145306818.0,3535890.0,174.0,86.0,Ambidestro,31,3,3,1,1,2029-07-30,False
+60,Pedro Barbosa,17,ZAG,Inter,Paraguai,75.0,80.0,16553791.0,3359837.0,182.0,72.0,Direito,13,7,14,7,0,2027-05-19,True
+61,Bruno Rocha,17,ZAG,São Paulo,Chile,70.0,78.0,88497032.0,1257774.0,165.0,77.0,Direito,15,4,6,2,2,2027-10-24,True
+62,Lucas Pereira,19,ATA,Bahia,Brasil,75.0,80.0,34326486.0,3551273.0,198.0,67.0,Ambidestro,8,0,11,1,1,2030-01-11,False
+63,Rodrigo Lima,32,PE,Grêmio,Brasil,87.0,87.0,16627694.0,4037991.0,190.0,87.0,Ambidestro,28,16,7,1,1,2029-12-22,True
+64,Nome Com Espacos,18,ZAG,Inter,Paraguai,72.0,76.0,102548244.0,4470633.0,183.0,89.0,Ambidestro,38,4,2,9,1,2026-02-11,True
+65,Carlos Fernandes,36,GOL,Santos,Peru,75.0,81.0,25824410.0,2641845.0,192.0,80.0,Ambidestro,13,6,14,4,1,2026-09-18,False
+66,Gabriel Cardoso,18,PE,Flamengo,Paraguai,71.0,76.0,33111210.0,3466112.0,187.0,87.0,Ambidestro,5,0,13,0,1,2028-07-03,False
+67,Diego Cardoso,19,ATA,Flamengo,Brasil,75.0,76.0,75077585.0,4835899.0,179.0,87.0,Direito,13,2,15,9,2,2025-04-18,True
+68,Rafael Costa,16,PD,Cruzeiro,Peru,79.0,79.0,18979195.0,1210130.0,166.0,65.0,Ambidestro,17,9,10,8,0,2029-03-21,False
+69,Pablo Monteiro,30,ZAG,Palmeiras,Brasil,91.0,96.0,42063163.0,1340449.0,168.0,65.0,Esquerdo,10,5,9,7,2,2029-10-03,False
+70,Diego Melo,28,LD,Palmeiras,Colômbia,84.0,85.0,130929484.0,4440243.0,184.0,62.0,Direito,26,8,6,6,2,2025-08-13,True
+71,Carlos Santos,22,VOL,Flamengo,Equador,76.0,80.0,115903075.0,1493834.0,173.0,84.0,Ambidestro,13,12,4,3,2,2028-12-21,True
+72,Pablo Melo,28,ATA,Cruzeiro,Peru,70.0,75.0,112423868.0,2448629.0,172.0,85.0,Direito,27,0,14,5,0,2030-02-28,False
+73,Rodrigo Oliveira,18,LE,Santos,Colômbia,86.0,92.0,3500000.0,85000.0,186.0,70.0,Direito,6,1,13,8,2,2026-04-13,True
+74,Bruno Pereira,27,ZAG,Cruzeiro,Uruguai,72.0,76.0,20527490.0,1506009.0,196.0,89.0,Ambidestro,9,3,3,9,1,2028-08-16,False
+75,Felipe Rocha,20,LD,Flamengo,Paraguai,88.0,92.0,136487208.0,642356.0,184.0,89.0,Esquerdo,4,3,14,0,0,2029-02-19,False
+76,Mateus Fernandes,18,PE,Cruzeiro,Chile,82.0,90.0,86609183.0,4009865.0,197.0,69.0,Direito,38,16,12,7,0,2025-01-01,True
+77,Rodrigo Monteiro,32,PD,Corinthians,Paraguai,82.0,90.0,100386691.0,2393083.0,189.0,86.0,Esquerdo,2,0,14,10,2,2025-08-03,False
+78,Marcos Costa,18,ZAG,Vitória,Argentina,77.0,81.0,38264391.0,2954509.0,184.0,85.0,Direito,6,4,12,9,2,2025-12-14,False
+80,Marcos Costa,18,VOL,Cruzeiro,Peru,89.0,94.0,41706910.0,1381028.0,176.0,70.0,Ambidestro,6,4,1,7,0,2029-08-10,False
+81,Thiago Cardoso,37,MEI,São Paulo,Colômbia,91.0,98.0,126200416.0,1647525.0,188.0,88.0,Esquerdo,28,19,9,4,1,2030-08-22,False
+82,Diego Cardoso,21,MEI,Palmeiras,Uruguai,69.0,76.0,76821021.0,723595.0,175.0,77.0,Esquerdo,38,4,8,8,0,2029-11-27,True
+83,Rodrigo Barbosa,23,LD,São Paulo,Peru,69.0,75.0,22205792.0,3164995.0,179.0,61.0,Esquerdo,22,0,13,1,2,2028-10-05,True
+84,Gustavo Monteiro,20,ATA,Flamengo,Argentina,90.0,97.0,5401317.0,2166845.0,178.0,69.0,Ambidestro,18,15,4,9,2,2029-09-30,True
+85,Marcos Fernandes,25,MEI,Palmeiras,Argentina,75.0,81.0,134471884.0,4516745.0,166.0,200.0,Ambidestro,19,3,1,3,2,2026-08-12,False
+86,Rodrigo Barbosa,29,ATA,Palmeiras,Brasil,73.0,74.0,105111625.0,3963778.0,167.0,84.0,Esquerdo,22,7,13,4,2,2025-03-08,False
+87,Diego Cardoso,18,ZAG,Vitória,Uruguai,72.0,72.0,125021258.0,4034210.0,176.0,68.0,Direito,15,3,10,7,0,2028-04-16,True
+88,Murilo Teixeira,17,MEI,Bahia,Brasil,84.0,90.0,51598937.0,2420072.0,100.0,63.0,Ambidestro,2,1,9,5,1,2026-05-25,False
+89,Vinicius Teixeira,29,LE,Vitória,Colômbia,78.0,80.0,22475857.0,3580961.0,170.0,87.0,Ambidestro,28,28,12,2,2,2028-04-18,False
+90,Rafael Fernandes,19,PE,Vitória,Equador,82.0,88.0,11669626.0,2977481.0,192.0,77.0,Ambidestro,20,9,9,0,0,2029-07-22,False
+91,João Almeida,32,PD,Vitória,Paraguai,69.0,71.0,103071694.0,4778392.0,167.0,69.0,Ambidestro,1,-2,14,7,1,2029-03-04,False
+92,Thiago Santos,18,PD,Flamengo,Uruguai,78.0,82.0,134261093.0,4363162.0,189.0,95.0,Direito,33,11,12,4,1,2030-01-02,True
+93,Gustavo Pereira,35,VOL,Grêmio,Argentina,72.0,73.0,86088688.0,2934414.0,169.0,95.0,Ambidestro,31,6,3,4,1,2026-10-08,True
+94,Vinicius Silva,27,GOL,Vitória,Paraguai,72.0,75.0,125768299.0,4647549.0,173.0,65.0,Direito,-1,1,6,4,1,2030-05-15,False
+95,Rodrigo Barbosa,29,PE,Corinthians,Uruguai,82.0,89.0,34937021.0,3649065.0,197.0,63.0,Direito,8,5,2,8,0,2028-05-30,True
+96,Bruno Cardoso,21,ZAG,Bahia,Uruguai,70.0,74.0,81588860.0,4495138.0,170.0,92.0,Ambidestro,14,5,9,2,2,2026-09-24,True
+97,Pablo Nascimento,37,ZAG,São Paulo,Peru,70.0,-10.0,8429809.0,4197846.0,183.0,79.0,Esquerdo,36,1,0,3,2,2029-07-22,False
+98,Gustavo Rodrigues,30,PE,Vitória,Uruguai,81.0,88.0,84208224.0,2698620.0,187.0,85.0,Direito,3,1,14,5,2,2026-03-11,False
+99,Pedro Souza,23,LD,Bahia,Peru,75.0,77.0,112542190.0,2102642.0,175.0,80.0,Ambidestro,7,4,14,5,0,2026-10-15,False
+100,João Araujo,32,LD,Inter,Equador,83.0,83.0,64920103.0,1824762.0,187.0,63.0,Direito,31,28,9,4,1,2030-04-12,False
+101,Enzo Barbosa,33,ATA,Flamengo,Peru,76.0,81.0,14032537.0,4803869.0,177.0,83.0,Ambidestro,6,3,4,4,0,2029-05-02,False
+102,Carlos Cardoso,33,VOL,Vitória,Uruguai,80.0,85.0,53734193.0,4290829.0,190.0,92.0,Direito,7,2,3,0,0,2026-07-16,False
+103,Rafael Araujo,31,GOL,Cruzeiro,Colômbia,78.0,83.0,90594561.0,4275666.0,197.0,94.0,Canhoto,29,4,4,9,1,2030-04-30,True
+104,Marcos Teixeira,27,ZAG,Bahia,Chile,91.0,91.0,14085546.0,4914948.0,195.0,70.0,Ambidestro,7,6,9,10,2,2029-04-07,True
+105,Gustavo Gomes,37,MEI,Santos,Uruguai,74.0,74.0,111153135.0,1730367.0,191.0,92.0,Ambidestro,2,2,3,7,2,2025-09-13,True
+106,Carlos Pereira,32,XYZ,Grêmio,Paraguai,84.0,90.0,146939100.0,2991974.0,181.0,90.0,Direito,35,10,15,3,1,2028-05-07,True
+107,Diego Cardoso,25,VOL,Bahia,Colômbia,78.0,85.0,33015330.0,4830672.0,189.0,85.0,Esquerdo,13,11,15,2,1,2025-06-22,False
+108,Bruno Rodrigues,38,PE,Inter,Colômbia,91.0,98.0,73212833.0,1171529.0,171.0,75.0,Direito,22,14,8,0,2,2030-12-16,True
+109,Pedro Costa,36,MEI,Flamengo,Uruguai,78.0,85.0,9999999999.0,4010457.0,195.0,72.0,Esquerdo,3,0,13,5,1,2025-08-31,True
+110,Rafael Souza,36,MEI,Santos,Equador,73.0,79.0,50312646.0,2448224.0,167.0,60.0,Esquerdo,34,23,1,9,2,2026-03-16,False
+111,Gustavo Nascimento,25,LD,São Paulo,Argentina,72.0,80.0,89067337.0,1383100.0,194.0,76.0,Ambidestro,34,16,15,2,0,2028-10-12,False
+112,Carlos Oliveira,34,MEI,Santos,Argentina,81.0,89.0,49901825.0,2549858.0,195.0,80.0,Direito,11,9,12,0,1,2029-04-21,True
+113,Thiago Souza,30,VOL,Palmeiras,Equador,76.0,81.0,82657700.0,1359801.0,190.0,92.0,Ambidestro,21,9,0,4,2,2026-04-26,False
+114,Marcos Barbosa,27,MEI,Santos,Equador,72.0,79.0,144588805.0,1852169.0,180.0,65.0,Ambidestro,14,2,15,7,2,2029-01-21,True
+116,Enzo Nascimento,30,ATA,Flamengo,Chile,91.0,91.0,19903714.0,399918.0,192.0,82.0,Ambidestro,35,14,9,1,2,2025-09-04,True
+117,Diego Araujo,31,ATA,Grêmio,Peru,72.0,78.0,101136581.0,693185.0,173.0,82.0,Direito,18,13,5,2,2,2029-05-29,True
+118,Caio Cardoso,39,MEI,Santos,Chile,82.0,90.0,66741007.0,3884004.0,187.0,69.0,Esquerdo,0,0,9,3,2,2020-01-01,True
+119,Marcos Souza,37,LE,Grêmio,Brasil,70.0,71.0,65995323.0,391084.0,190.0,88.0,Direito,1,0,6,8,0,2025-08-20,True
+120,Thiago Lima,32,VOL,Corinthians,Chile,86.0,91.0,111314222.0,2540784.0,182.0,63.0,Ambidestro,14,13,10,9,2,2026-12-19,False
+121,Caio Melo,33,LD,Corinthians,Colômbia,80.0,89.0,101355262.0,1562488.0,195.0,75.0,Direito,3,2,12,4,2,2026-08-15,False
+122,Felipe Rodrigues,17,GOL,Vitória,Argentina,80.0,83.0,121038730.0,3132823.0,170.0,94.0,Ambidestro,26,13,4,3,0,2028-01-05,False
+123,Carlos Lima,37,ATA,Flamengo,Chile,83.0,86.0,51309096.0,1004119.0,195.0,75.0,Ambidestro,4,1,6,9,2,2027-04-18,False
+124,Diego Lima,23,GOL,Bahia,Paraguai,82.0,84.0,137958141.0,4191464.0,194.0,66.0,Ambidestro,20,9,12,7,1,2027-04-13,False
+125,Lucas Nascimento,26,LE,Inter,Peru,91.0,93.0,79540076.0,1298519.0,177.0,81.0,Direito,2,2,7,6,2,2027-10-04,False
+126,Diego Pereira,33,ZAG,Corinthians,Equador,82.0,84.0,49704946.0,4567773.0,168.0,93.0,Direito,16,15,15,1,2,2025-07-18,True
+127,Rodrigo Fernandes,29,PD,Vitória,Brasil,68.0,71.0,130009127.0,4112419.0,166.0,60.0,Ambidestro,14,1,4,-1,1,2025-02-18,True
+128,Rafael Santos,32,VOL,Palmeiras,Uruguai,84.0,90.0,64984579.0,1630042.0,198.0,76.0,Esquerdo,34,9,0,4,1,2025-11-20,False
+129,Mateus Oliveira,28,LD,Santos,Peru,77.0,78.0,101545685.0,4656395.0,195.0,63.0,Ambidestro,36,7,7,0,2,2026-12-03,True
+130,Thiago Rodrigues,31,LE,Cruzeiro,Equador,84.0,84.0,73071524.0,410590.0,169.0,77.0,Ambidestro,21,18,3,9,-1,2025-05-15,True
+131,João Lima,26,ATA,Corinthians,Chile,90.0,96.0,104763431.0,4554566.0,186.0,84.0,Ambidestro,13,9,4,2,2,2025-11-18,False
+132,Carlos Silva,17,PE,Bahia,Equador,78.0,84.0,131995362.0,1933763.0,187.0,95.0,Esquerdo,27,7,2,6,0,2029-04-06,True
+133,Enzo Costa,35,VOL,Santos,Paraguai,76.0,78.0,97124731.0,913813.0,170.0,60.0,Esquerdo,0,20,2,7,1,2028-01-10,True
+134,Rodrigo Melo,20,PE,Palmeiras,Brasil,85.0,93.0,24356874.0,2988848.0,170.0,80.0,Esquerdo,11,6,14,0,1,2029-08-22,False
+136,Gabriel Lima,27,VOL,Bahia,Peru,82.0,83.0,89478878.0,3206747.0,186.0,88.0,Esquerdo,15,15,6,6,2,2026-07-12,False
+137,André Teixeira,26,MEI,Cruzeiro,Chile,80.0,85.0,87779421.0,3174580.0,182.0,85.0,Esquerdo,30,10,5,1,2,2027-03-30,True
+138,João Melo,37,GOL,Grêmio,Uruguai,82.0,86.0,81591019.0,2050220.0,181.0,69.0,Ambidestro,1,1,6,6,1,2025-10-30,False
+139,Diego Cardoso,35,LD,Cruzeiro,Brasil,85.0,85.0,29658631.0,2102312.0,187.0,70.0,Ambidestro,37,12,13,9,0,2029-06-25,False
+140,Rodrigo Cardoso,29,PE,Cruzeiro,Chile,75.0,83.0,119962769.0,3158342.0,190.0,89.0,Ambidestro,0,0,8,9,2,2030-08-12,True
+141,Pedro Costa,27,ATA,Vitória,Colômbia,81.0,82.0,92391261.0,3839606.0,178.0,93.0,Esquerdo,30,3,9,5,1,2026-02-04,False
+142,Caixa Baixa,39,LD,Palmeiras,Uruguai,69.0,70.0,65774883.0,4348470.0,176.0,95.0,Direito,20,2,9,5,2,2029-10-13,False
+143,Marcos Rodrigues,23,LE,Grêmio,Peru,80.0,80.0,104677311.0,57329.0,178.0,73.0,Esquerdo,11,2,13,1,2,2026-02-21,True
+144,Rodrigo Gomes,27,ZAG,Cruzeiro,Peru,76.0,83.0,105672729.0,4944152.0,172.0,82.0,Esquerdo,12,7,3,7,2,2026-12-08,False
+145,Pedro Pereira,35,PE,Vitória,Uruguai,75.0,79.0,137423506.0,3278666.0,191.0,68.0,Ambidestro,8,5,3,6,1,2027-01-31,False
+146,Gabriel Pereira,36,GOL,Vitória,Equador,83.0,87.0,14691162.0,3031838.0,165.0,91.0,Direito,11,8,5,3,1,2030-09-02,False
+147,João Rocha,29,LD,Flamengo,Chile,83.0,85.0,78707288.0,294266.0,182.0,74.0,Ambidestro,26,22,14,4,0,2030-02-17,False
+148,Murilo Souza,33,GOL,Grêmio,Chile,85.0,90.0,114426593.0,2549858.0,180.0,79.0,Direito,7,1,8,7,1,2028-11-28,True
+149,Rafael Monteiro,30,PE,Corinthians,Chile,90.0,96.0,55850763.0,517929.0,187.0,94.0,Esquerdo,15,6,11,9,2,2026-11-21,False
+150,Gabriel Melo,38,VOL,Flamengo,Colômbia,84.0,85.0,34361282.0,1133091.0,180.0,69.0,Ambidestro,18,18,8,5,0,2029-05-28,False
+151,Enzo Dias,20,VOL,Bahia,Paraguai,70.0,71.0,73142178.5,4114013.0,185.0,60.0,Ambidestro,26,12,14,1,2,2030-02-21,False
+152,Felipe Gomes,18,GOL,Bahia,Paraguai,74.0,81.0,147217552.0,4868058.0,173.0,91.0,Esquerdo,25,6,13,10,0,2025-07-08,True
+153,Lucas Melo,36,LD,São Paulo,Uruguai,82.0,89.0,81331405.0,1353599.0,182.0,65.0,Ambidestro,1,0,5,5,1,2025-12-04,False
+156,Gabriel Melo,32,ATA,Cruzeiro,Equador,91.0,94.0,58616175.0,747191.0,171.0,68.0,Direito,10,7,11,9,2,2029-04-22,False
+158,Vinicius Monteiro,36,ATA,Palmeiras,Brasil,71.0,74.0,97231561.0,2674765.0,173.0,84.0,Ambidestro,15,15,12,6,1,2026-12-09,False
+159,Mateus Souza,18,ATA,Santos,Colômbia,76.0,79.0,134799307.0,3504896.0,192.0,85.0,Direito,37,2,0,10,2,2026-09-18,False
+160,Duplicado Exato,18,VOL,Cruzeiro,Argentina,72.0,80.0,83560488.0,3689898.0,180.0,63.0,Direito,5,4,6,1,1,2026-04-21,False
+161,Duplicado Exato,35,ATA,Grêmio,Paraguai,68.0,70.0,140693182.0,4358779.0,181.0,70.0,Esquerdo,19,5,3,2,2,2028-01-06,True
+162,Vinicius Fernandes,16,ZAG,Inter,Paraguai,76.0,77.0,15181822.0,4211032.0,175.0,83.0,Direito,27,8,2,4,0,2026-04-18,True
+163,Vinicius Barbosa,39,GOL,Santos,Uruguai,75.0,75.0,48339458.0,316651.0,191.0,74.0,Esquerdo,0,0,0,3,1,2028-08-03,False
+164,Mateus Araujo,18,ZAG,Palmeiras,Equador,75.0,83.0,76081172.0,2626321.0,185.0,65.0,Ambidestro,7,0,5,7,0,2029-02-20,True
+165,Bruno Cardoso,25,VOL,São Paulo,Uruguai,86.0,93.0,2012048.0,3459632.0,166.0,74.0,Ambidestro,15,14,11,5,2,2025-02-09,False
+166,Caio Teixeira,16,LE,Flamengo,Uruguai,84.0,87.0,75415024.0,800364.0,167.0,74.0,Ambidestro,19,3,6,6,2,2029-03-06,False
+167,João Rocha,39,PE,Cruzeiro,Brasil,88.0,94.0,117064826.0,1116460.0,180.0,78.0,Esquerdo,37,3,4,5,1,2028-08-29,False
+168,Gabriel Santos,30,VOL,Corinthians,Equador,72.0,73.0,125405717.0,2654302.0,191.0,67.0,Ambidestro,14,1,6,5,0,2030-01-26,False
+169,Marcos Souza,30,VOL,São Paulo,Paraguai,89.0,93.0,40115367.0,785149.0,180.0,82.0,Esquerdo,7,1,5,8,0,2028-05-09,False
+170,Pedro Costa,21,ATA,Palmeiras,Brasil,71.0,78.0,16854194.0,1884688.0,173.0,72.0,Esquerdo,25,14,7,5,2,2025-12-11,False
+172,Mateus Monteiro,27,MEI,Cruzeiro,Chile,82.0,84.0,79516689.0,4205006.0,191.0,95.0,Esquerdo,11,4,8,0,0,2028-02-20,False
+173,Lucas Araujo,20,LE,Vitória,Equador,88.0,96.0,146467884.0,4085786.0,187.0,92.0,Esquerdo,12,10,7,6,1,2027-01-07,True
+174,Diego Rocha,26,MEI,São Paulo,Uruguai,83.0,91.0,27179606.0,2099175.0,180.0,77.0,Ambidestro,1,1,1,0,0,2029-05-10,False
+175,Diego Rocha,21,PD,Cruzeiro,Uruguai,86.0,86.0,50828589.0,4149097.0,184.0,71.0,Esquerdo,15,10,11,0,0,2025-08-19,True
+176,Gabriel Gomes,35,MEI,Corinthians,Paraguai,78.0,81.0,16286932.0,203818.0,174.0,69.0,Direito,1,1,0,8,1,2025-10-25,False
+177,Gabriel Pereira,38,LE,Santos,Equador,77.0,82.0,85470112.0,1481317.0,187.0,74.0,Ambidestro,37,3,10,9,0,2029-03-30,False
+179,Gustavo Silva,27,ZAG,Bahia,Chile,90.0,95.0,67285615.0,588703.0,187.0,76.0,Direito,10,10,2,0,0,2029-04-30,False
+180,Murilo Araujo,39,LE,Palmeiras,Equador,80.0,85.0,60854403.0,1384461.0,193.0,64.0,Direito,10,6,15,4,0,2028-07-29,False
